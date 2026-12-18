@@ -1,0 +1,6 @@
+var kantorplndata = {"type":"FeatureCollection", "features": [
+{"type":"Feature","geometry":{"type":"Point","coordinates":[102.25007239100006,-3.791131329999928,70.58729999999923,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Kantor PLN Bengkulu","FCODE":"","REMARK":"Kantor PLN","SRS_ID":"","LCODE":"HB0080","METADATA":""}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[102.29898480000008,-3.822770486999957,115.53070000000298,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Kantor PLN Bengkulu","FCODE":"","REMARK":"Kantor PLN","SRS_ID":"","LCODE":"HB0080","METADATA":""}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[102.35174403700006,-3.7869039439999597,0,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Kantor PLN Pelayanan Kembangseri","FCODE":"","REMARK":"Kantor PLN","SRS_ID":"","LCODE":"HB0080","METADATA":""}},
+{"type":"Feature","geometry":{"type":"Point","coordinates":[102.30949194300007,-3.8632620709999514,26.081200000000536,-1.7976931348623157e+308]},"properties":{"NAMOBJ":"Kantor PLN Muara Dua","FCODE":"","REMARK":"Kantor PLN","SRS_ID":"","LCODE":"HB0080","METADATA":""}}
+]}
